@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "crzv",
+  "version": "${version}",
+  "name": "crzv client",
+  "description": "A visual client with a liquid-glass GUI, live skies, breathing block overlay, fullbright, clear weather and freelook.",
+  "authors": ["crzv"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.crzv.client.CrzvClient"]
+  },
+  "mixins": ["crzv.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
